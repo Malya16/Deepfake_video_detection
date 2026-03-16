@@ -72,7 +72,6 @@ for epoch in range(EPOCHS):
     val_loss /= len(val_loader)
     val_acc = accuracy_score(all_labels, all_preds)
     val_f1 = f1_score(all_labels, all_preds)
-
     print(f"\nEpoch {epoch+1}/{EPOCHS}")
     print(f"Train Loss: {train_loss:.4f}")
     print(f"Val Loss: {val_loss:.4f}")
